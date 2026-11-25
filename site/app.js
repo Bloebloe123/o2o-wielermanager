@@ -105,12 +105,28 @@ async function laadInstellingen() {
     // Instellingen van voor de prijs over meerdere seizoenen: neem ook de nieuwe prijsschijven over,
     // want de oude grenzen hoorden bij de punten van één seizoen.
     if (!opgeslagen.prijs_gewichten) delete opgeslagen.prijsschijven;
+    // Transferperiodes die nog de oude standaard van vier dagen volgen, worden de nieuwe standaard van een week.
+    // Wat een admin zelf aanpaste, blijft staan.
+    if (oudeStandaardVensters(opgeslagen.transferperiodes, standaard.transferperiodes)) {
+      opgeslagen.transferperiodes = standaard.transferperiodes;
+      if (standaard.admins.includes(staat.ik.email)) {
+        await window.storage.set("instellingen", JSON.stringify(opgeslagen), true);
+      }
+    }
     return normaliseer({ ...standaard, ...opgeslagen });
   }
   if (standaard.admins.includes(staat.ik.email)) {
     await window.storage.set("instellingen", JSON.stringify(standaard), true);
   }
   return normaliseer(standaard);
+}
+
+// Volgen de opgeslagen transferperiodes nog de oude standaard (vier dagen, met dezelfde einddata)?
+function oudeStandaardVensters(opgeslagen, standaard) {
+  if (!opgeslagen?.length || !standaard?.length || opgeslagen.length !== standaard.length) return false;
+  const dagen = (tp) => Math.round((new Date(tp.sluit) - new Date(tp.open)) / 86400000) + 1;
+  const sluit = (lijst) => lijst.map((tp) => tp.sluit).sort().join();
+  return opgeslagen.every((tp) => dagen(tp) === 4) && sluit(opgeslagen) === sluit(standaard);
 }
 
 async function haalJson(url) {

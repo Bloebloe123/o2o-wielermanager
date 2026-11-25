@@ -330,7 +330,17 @@ function transferRij(tp = { open: "", sluit: "" }) {
   const { maak } = ctx;
   const rij = maak("div", { klasse: "periode-rij transfer-rij" }, [
     maak("strong", { klasse: "tp-nr" }),
-    maak("input", { type: "date", klasse: "tp-open", value: tp.open }),
+    maak("input", {
+      type: "date", klasse: "tp-open", value: tp.open,
+      // Standaard duurt een transferperiode een week: vul het einde aan als het nog leeg is of voor het begin ligt.
+      onchange: (e) => {
+        const sluit = rij.querySelector(".tp-sluit");
+        if (!e.target.value || (sluit.value && sluit.value >= e.target.value)) return;
+        const d = new Date(`${e.target.value}T12:00:00Z`);
+        d.setUTCDate(d.getUTCDate() + 6);
+        sluit.value = d.toISOString().slice(0, 10);
+      },
+    }),
     maak("span", { tekst: "tot en met" }),
     maak("input", { type: "date", klasse: "tp-sluit", value: tp.sluit }),
     maak("button", {
@@ -365,7 +375,7 @@ function tekenInstellingen() {
       maak("span", { tekst: "tot en met" }),
       maak("input", { type: "date", name: "seizoen_einde", value: inst.seizoen_einde }),
     ]),
-    maak("p", { klasse: "klein", tekst: "Ploegen kiezen kan tot de seizoensstart. Elke transferperiode sluit een periode af: de volgende periode begint de dag na het einde van de transferperiode." }),
+    maak("p", { klasse: "klein", tekst: "Ploegen kiezen kan tot de seizoensstart. Elke transferperiode sluit een periode af: de volgende periode begint de dag na het einde van de transferperiode. Een transferperiode duurt standaard een week: kies je een begindatum, dan vult het einde zich aan." }),
     rijen,
     maak("button", {
       type: "button", klasse: "knop knop-klein-tekst", tekst: "+ Transferperiode",
