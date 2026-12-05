@@ -1,5 +1,105 @@
 {
  "seizoen": 2027,
- "aantal": 0,
- "koersen": []
+ "aantal": 9,
+ "koersen": [
+  {
+   "naam": "Surf Coast Classic",
+   "start": "2027-01-28",
+   "eind": "2027-01-28",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46895,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Cadel Evans Great Ocean Road Race",
+   "start": "2027-01-31",
+   "eind": "2027-01-31",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46899,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Muscat Classic",
+   "start": "2027-01-31",
+   "eind": "2027-01-31",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46900,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Figueira Champions Classic",
+   "start": "2027-02-13",
+   "eind": "2027-02-13",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46914,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Clasica de Almeria",
+   "start": "2027-02-14",
+   "eind": "2027-02-14",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46916,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Faun Ardèche Classic",
+   "start": "2027-02-27",
+   "eind": "2027-02-27",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46923,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Omloop Nieuwsblad",
+   "start": "2027-02-27",
+   "eind": "2027-02-27",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46922,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Faun Drôme Classic",
+   "start": "2027-02-28",
+   "eind": "2027-02-28",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46925,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Kuurne - Brussel - Kuurne",
+   "start": "2027-02-28",
+   "eind": "2027-02-28",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46926,
+   "cq_tourid": null
+  }
+ ]
 }
