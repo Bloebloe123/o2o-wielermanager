@@ -1,7 +1,18 @@
 {
  "seizoen": 2027,
- "aantal": 9,
+ "aantal": 29,
  "koersen": [
+  {
+   "naam": "Tour Down Under",
+   "start": "2027-01-19",
+   "eind": "2027-01-24",
+   "klasse": "WT",
+   "cq_categorie": "2.WT1",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 46981,
+   "cq_tourid": 4905
+  },
   {
    "naam": "Surf Coast Classic",
    "start": "2027-01-28",
@@ -36,6 +47,28 @@
    "cq_tourid": null
   },
   {
+   "naam": "Tour of Oman",
+   "start": "2027-02-01",
+   "eind": "2027-02-05",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47003,
+   "cq_tourid": 4907
+  },
+  {
+   "naam": "Volta a la Comunitat Valenciana",
+   "start": "2027-02-03",
+   "eind": "2027-02-07",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47015,
+   "cq_tourid": 4909
+  },
+  {
    "naam": "Figueira Champions Classic",
    "start": "2027-02-13",
    "eind": "2027-02-13",
@@ -56,6 +89,39 @@
    "soort": "eendags",
    "cq_raceid": 46916,
    "cq_tourid": null
+  },
+  {
+   "naam": "UAE Tour",
+   "start": "2027-02-15",
+   "eind": "2027-02-21",
+   "klasse": "WT",
+   "cq_categorie": "2.WT3",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47030,
+   "cq_tourid": 4912
+  },
+  {
+   "naam": "Volta ao Algarve",
+   "start": "2027-02-17",
+   "eind": "2027-02-21",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47037,
+   "cq_tourid": 4913
+  },
+  {
+   "naam": "Vuelta a Andalucia / Ruta Del Sol",
+   "start": "2027-02-17",
+   "eind": "2027-02-21",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47043,
+   "cq_tourid": 4914
   },
   {
    "naam": "Faun Ardèche Classic",
@@ -99,6 +165,160 @@
    "is_grote_ronde": false,
    "soort": "eendags",
    "cq_raceid": 46926,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Trofeo Laigueglia",
+   "start": "2027-03-03",
+   "eind": "2027-03-03",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46929,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Strade Bianche",
+   "start": "2027-03-06",
+   "eind": "2027-03-06",
+   "klasse": "WT",
+   "cq_categorie": "1.WT2",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46930,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Paris - Nice",
+   "start": "2027-03-07",
+   "eind": "2027-03-14",
+   "klasse": "WT",
+   "cq_categorie": "2.WT1",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47072,
+   "cq_tourid": 4918
+  },
+  {
+   "naam": "Tirreno - Adriatico",
+   "start": "2027-03-08",
+   "eind": "2027-03-14",
+   "klasse": "WT",
+   "cq_categorie": "2.WT1",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47082,
+   "cq_tourid": 4919
+  },
+  {
+   "naam": "Milano - Torino",
+   "start": "2027-03-17",
+   "eind": "2027-03-17",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46941,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Nokere Koerse",
+   "start": "2027-03-17",
+   "eind": "2027-03-17",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46942,
+   "cq_tourid": null
+  },
+  {
+   "naam": "GP de Denain - Porte du Hainaut",
+   "start": "2027-03-18",
+   "eind": "2027-03-18",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46943,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Bredene Koksijde Classic",
+   "start": "2027-03-19",
+   "eind": "2027-03-19",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46944,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Milano - Sanremo",
+   "start": "2027-03-20",
+   "eind": "2027-03-20",
+   "klasse": "WT",
+   "cq_categorie": "1.WT1",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46946,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Volta a Catalunya",
+   "start": "2027-03-22",
+   "eind": "2027-03-28",
+   "klasse": "WT",
+   "cq_categorie": "2.WT2",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47101,
+   "cq_tourid": 4922
+  },
+  {
+   "naam": "Ronde van Brugge",
+   "start": "2027-03-24",
+   "eind": "2027-03-24",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46953,
+   "cq_tourid": null
+  },
+  {
+   "naam": "E3 Saxo Classic",
+   "start": "2027-03-26",
+   "eind": "2027-03-26",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46954,
+   "cq_tourid": null
+  },
+  {
+   "naam": "In Flanders Fields",
+   "start": "2027-03-28",
+   "eind": "2027-03-28",
+   "klasse": "WT",
+   "cq_categorie": "1.WT2",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46956,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Dwars door Vlaanderen",
+   "start": "2027-03-31",
+   "eind": "2027-03-31",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 46962,
    "cq_tourid": null
   }
  ]
