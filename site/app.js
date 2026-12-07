@@ -105,15 +105,19 @@ async function laadInstellingen() {
     // Instellingen van voor de prijs over meerdere seizoenen: neem ook de nieuwe prijsschijven over,
     // want de oude grenzen hoorden bij de punten van één seizoen.
     if (!opgeslagen.prijs_gewichten) delete opgeslagen.prijsschijven;
-    // Transferperiodes die nog de oude standaard van vier dagen volgen, worden de nieuwe standaard van een week.
-    // Wat een admin zelf aanpaste, blijft staan.
-    if (oudeStandaardVensters(opgeslagen.transferperiodes, standaard.transferperiodes)) {
-      opgeslagen.transferperiodes = standaard.transferperiodes;
+    const inst = normaliseer({ ...standaard, ...opgeslagen });
+    // Eenmalig: transferperiodes korter dan een week worden een week (zelfde einddatum, vroeger open).
+    // Daarna staat er een vlag en blijft wat een admin instelt gewoon staan.
+    if (!opgeslagen.transferperiodes_week) {
+      opgeslagen.transferperiodes = verlengTotWeek(inst.transferperiodes, inst.seizoen_start);
+      opgeslagen.transferperiodes_week = true;
+      delete opgeslagen.periodes;
       if (standaard.admins.includes(staat.ik.email)) {
         await window.storage.set("instellingen", JSON.stringify(opgeslagen), true);
       }
+      return normaliseer({ ...standaard, ...opgeslagen });
     }
-    return normaliseer({ ...standaard, ...opgeslagen });
+    return inst;
   }
   if (standaard.admins.includes(staat.ik.email)) {
     await window.storage.set("instellingen", JSON.stringify(standaard), true);
@@ -121,12 +125,18 @@ async function laadInstellingen() {
   return normaliseer(standaard);
 }
 
-// Volgen de opgeslagen transferperiodes nog de oude standaard (vier dagen, met dezelfde einddata)?
-function oudeStandaardVensters(opgeslagen, standaard) {
-  if (!opgeslagen?.length || !standaard?.length || opgeslagen.length !== standaard.length) return false;
-  const dagen = (tp) => Math.round((new Date(tp.sluit) - new Date(tp.open)) / 86400000) + 1;
-  const sluit = (lijst) => lijst.map((tp) => tp.sluit).sort().join();
-  return opgeslagen.every((tp) => dagen(tp) === 4) && sluit(opgeslagen) === sluit(standaard);
+// Laat elke transferperiode minstens een week duren: het einde blijft, het begin schuift naar voren,
+// maar nooit voor de seizoensstart of tot in de vorige transferperiode.
+function verlengTotWeek(vensters, seizoenStart) {
+  const dag = (iso, n) => { const d = new Date(`${iso}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  let vorige = null;
+  return [...vensters].sort((x, y) => x.sluit.localeCompare(y.sluit)).map(({ open, sluit }) => {
+    let nieuw = dag(sluit, -6);
+    if (nieuw < seizoenStart) nieuw = seizoenStart;
+    if (vorige && nieuw <= vorige) nieuw = dag(vorige, 1);
+    vorige = sluit;
+    return { open: nieuw < open ? nieuw : open, sluit };
+  });
 }
 
 async function haalJson(url) {
