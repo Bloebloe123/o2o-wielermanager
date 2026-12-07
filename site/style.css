@@ -398,3 +398,8 @@ body.rustig .alleen-rustig { display: inline-block; }
 .detail .zeges-blok > summary::after { content: "+"; font-family: var(--o2o-font-ui); font-weight: 600; color: var(--o2o-blue); }
 .detail .zeges-blok[open] > summary::after { content: "−"; }
 .detail .zeges-blok[open] { margin-bottom: 8px; }
+
+/* Kalender: voorlopige koersen (datum geschat op basis van vorig seizoen). */
+ul.koersen li.voorlopig { color: var(--o2o-gray); font-style: italic; }
+ul.koersen li.voorlopig .badge { opacity: 0.7; font-style: normal; }
+.kalender-voorlopig { margin-bottom: 12px; }

@@ -141,8 +141,18 @@ def kandidaten_uit_kalender(kalender, seizoen, vandaag, afgeronde_tours):
 
 
 def schrijf_kalender(pad, seizoen, kalender):
-    """Schrijft kalender.json, enkel als de inhoud veranderd is."""
+    """Schrijft kalender.json, enkel als de inhoud veranderd is. Bij een nieuw seizoen
+    gaat de kalender van het vorige naar data/archief: de spelsite toont daarmee
+    voorlopige data voor koersen die CQ nog niet op de nieuwe kalender heeft."""
     inhoud = {"seizoen": seizoen, "aantal": len(kalender), "koersen": kalender}
+    if pad.exists():
+        oud = json.loads(pad.read_text())
+        if oud.get("seizoen") and oud["seizoen"] != seizoen and oud.get("koersen"):
+            archief = pad.parent / "archief" / f"kalender-{oud['seizoen']}.json"
+            if not archief.exists():
+                archief.parent.mkdir(parents=True, exist_ok=True)
+                archief.write_text(json.dumps(oud, ensure_ascii=False, indent=1) + "\n")
+                print(f"Kalender van {oud['seizoen']} gearchiveerd in {archief.name}")
     if pad.exists() and json.loads(pad.read_text()) == inhoud:
         print("kalender.json: geen wijzigingen")
         return

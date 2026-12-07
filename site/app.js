@@ -154,7 +154,7 @@ async function start() {
     document.body.classList.toggle("rustig", ["rustig", "gemengd"].includes(staat.inst.layout));
     document.body.classList.toggle("gemengd", staat.inst.layout === "gemengd");
     try { localStorage.setItem("layout", staat.inst.layout || "klassiek"); } catch { /* geen opslag: niet erg */ }
-    const [renners, koersen, mijnProfielen, mijn, alleCorrecties, kalender, alleNaamwijzigingen, koersenVorig, alleVerwijderingen] = await Promise.all([
+    const [renners, koersen, mijnProfielen, mijn, alleCorrecties, kalender, alleNaamwijzigingen, koersenVorig, alleVerwijderingen, kalenderVorig] = await Promise.all([
       haalJson(staat.inst.renners_url),
       haalJson(staat.inst.koersen_url),
       alleRecords(profielen, { mine: true }),
@@ -166,12 +166,17 @@ async function start() {
       // Uitslagen van vorig seizoen, om de renners in te delen per type.
       haalJson(staat.inst.koersen_vorig_url.replace("{vorig}", staat.inst.seizoen - 1)).catch(() => null),
       alleRecords(verwijderingen, {}),
+      // Kalender van vorig seizoen: voorlopige data voor koersen die CQ nog niet heeft.
+      staat.inst.kalender_vorig_url
+        ? haalJson(staat.inst.kalender_vorig_url.replace("{vorig}", staat.inst.seizoen - 1)).catch(() => null)
+        : null,
     ]);
     staat.renners = renners.renners;
     staat.rennerOpId = new Map(staat.renners.map((r) => [r.cq_riderid, r]));
     staat.koersen = koersen;
     if (staat.inst.testmodus) await zetTestmodusKlaar();
     staat.kalender = kalender;
+    staat.kalenderVorig = kalenderVorig?.seizoen === staat.inst.seizoen - 1 ? kalenderVorig.koersen || [] : [];
     staat.koersenVorig = koersenVorig?.koersen || [];
     staat.alleCorrecties = alleCorrecties;
     staat.alleNaamwijzigingen = alleNaamwijzigingen;

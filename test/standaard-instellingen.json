@@ -7,6 +7,7 @@
   "koersen_url": "https://bloebloe123.github.io/o2o-wielermanager/data/voorbeeld/koersen-2026.json",
   "koersen_vorig_url": "https://bloebloe123.github.io/o2o-wielermanager/data/archief/koersen-2026.json",
   "kalender_url": "https://bloebloe123.github.io/o2o-wielermanager/data/voorbeeld/kalender-2026.json",
+  "kalender_vorig_url": "https://bloebloe123.github.io/o2o-wielermanager/data/archief/kalender-{vorig}.json",
   "workflow_url": "https://github.com/Bloebloe123/o2o-wielermanager/actions/workflows/import.yml",
   "budget": 125,
   "ploeggrootte": 25,
