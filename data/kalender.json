@@ -1,6 +1,6 @@
 {
  "seizoen": 2027,
- "aantal": 29,
+ "aantal": 42,
  "koersen": [
   {
    "naam": "Tour Down Under",
@@ -300,7 +300,7 @@
    "cq_tourid": null
   },
   {
-   "naam": "In Flanders Fields",
+   "naam": "In Flanders Fields - from Middelkerke to Wevelgem",
    "start": "2027-03-28",
    "eind": "2027-03-28",
    "klasse": "WT",
@@ -319,6 +319,149 @@
    "is_grote_ronde": false,
    "soort": "eendags",
    "cq_raceid": 46962,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Ronde van Vlaanderen",
+   "start": "2027-04-04",
+   "eind": "2027-04-04",
+   "klasse": "WT",
+   "cq_categorie": "1.WT1",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47129,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Paris - Roubaix",
+   "start": "2027-04-11",
+   "eind": "2027-04-11",
+   "klasse": "WT",
+   "cq_categorie": "1.WT1",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47130,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Amstel Gold Race",
+   "start": "2027-04-18",
+   "eind": "2027-04-18",
+   "klasse": "WT",
+   "cq_categorie": "1.WT2",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47131,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Flèche Wallonne",
+   "start": "2027-04-21",
+   "eind": "2027-04-21",
+   "klasse": "WT",
+   "cq_categorie": "1.WT2",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47132,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Liège - Bastogne - Liège",
+   "start": "2027-04-25",
+   "eind": "2027-04-25",
+   "klasse": "WT",
+   "cq_categorie": "1.WT1",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47133,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Eschborn - Frankfurt",
+   "start": "2027-05-01",
+   "eind": "2027-05-01",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47134,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Copenhagen Sprint",
+   "start": "2027-06-13",
+   "eind": "2027-06-13",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47135,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Clasica San Sebastian",
+   "start": "2027-07-31",
+   "eind": "2027-07-31",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47136,
+   "cq_tourid": null
+  },
+  {
+   "naam": "ADAC Cyclassics - Hamburg",
+   "start": "2027-08-15",
+   "eind": "2027-08-15",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47137,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Bretagne Classic - Ouest-France",
+   "start": "2027-08-22",
+   "eind": "2027-08-22",
+   "klasse": "WT",
+   "cq_categorie": "1.WT3",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47138,
+   "cq_tourid": null
+  },
+  {
+   "naam": "GP de Québec",
+   "start": "2027-09-10",
+   "eind": "2027-09-10",
+   "klasse": "WT",
+   "cq_categorie": "1.WT2",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47139,
+   "cq_tourid": null
+  },
+  {
+   "naam": "GP de Montréal",
+   "start": "2027-09-12",
+   "eind": "2027-09-12",
+   "klasse": "WT",
+   "cq_categorie": "1.WT2",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47140,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Il Lombardia",
+   "start": "2027-10-09",
+   "eind": "2027-10-09",
+   "klasse": "WT",
+   "cq_categorie": "1.WT1",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47141,
    "cq_tourid": null
   }
  ]
