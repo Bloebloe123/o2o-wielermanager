@@ -1,6 +1,6 @@
 {
  "seizoen": 2027,
- "aantal": 42,
+ "aantal": 64,
  "koersen": [
   {
    "naam": "Tour Down Under",
@@ -322,6 +322,17 @@
    "cq_tourid": null
   },
   {
+   "naam": "GP Miguel Indurain",
+   "start": "2027-04-03",
+   "eind": "2027-04-03",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47142,
+   "cq_tourid": null
+  },
+  {
    "naam": "Ronde van Vlaanderen",
    "start": "2027-04-04",
    "eind": "2027-04-04",
@@ -333,6 +344,17 @@
    "cq_tourid": null
   },
   {
+   "naam": "Scheldeprijs",
+   "start": "2027-04-07",
+   "eind": "2027-04-07",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47143,
+   "cq_tourid": null
+  },
+  {
    "naam": "Paris - Roubaix",
    "start": "2027-04-11",
    "eind": "2027-04-11",
@@ -341,6 +363,17 @@
    "is_grote_ronde": false,
    "soort": "eendags",
    "cq_raceid": 47130,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Brabantse Pijl",
+   "start": "2027-04-16",
+   "eind": "2027-04-16",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47144,
    "cq_tourid": null
   },
   {
@@ -385,6 +418,61 @@
    "is_grote_ronde": false,
    "soort": "eendags",
    "cq_raceid": 47134,
+   "cq_tourid": null
+  },
+  {
+   "naam": "GP du Morbihan",
+   "start": "2027-05-08",
+   "eind": "2027-05-08",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47145,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Tro-Bro Léon",
+   "start": "2027-05-09",
+   "eind": "2027-05-09",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47146,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Classique Dunkerque - Hauts de France",
+   "start": "2027-05-18",
+   "eind": "2027-05-18",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47147,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Brussels Cycling Classic",
+   "start": "2027-06-06",
+   "eind": "2027-06-06",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47148,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Circuit Franco-Belge",
+   "start": "2027-06-09",
+   "eind": "2027-06-09",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47149,
    "cq_tourid": null
   },
   {
@@ -443,6 +531,17 @@
    "cq_tourid": null
   },
   {
+   "naam": "GP de Fourmies",
+   "start": "2027-09-12",
+   "eind": "2027-09-12",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47150,
+   "cq_tourid": null
+  },
+  {
    "naam": "GP de Montréal",
    "start": "2027-09-12",
    "eind": "2027-09-12",
@@ -454,6 +553,105 @@
    "cq_tourid": null
   },
   {
+   "naam": "GP de Wallonie",
+   "start": "2027-09-15",
+   "eind": "2027-09-15",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47151,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Flandrien 0.0 Classic",
+   "start": "2027-09-18",
+   "eind": "2027-09-18",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47152,
+   "cq_tourid": null
+  },
+  {
+   "naam": "GP Industria & Artigianato - Larciano",
+   "start": "2027-09-26",
+   "eind": "2027-09-26",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47153,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Coppa Sabatini - GP Citta di Peccioli",
+   "start": "2027-09-30",
+   "eind": "2027-09-30",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47154,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Giro dell'Emilia",
+   "start": "2027-10-02",
+   "eind": "2027-10-02",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47155,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Coppa Bernocchi",
+   "start": "2027-10-03",
+   "eind": "2027-10-03",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47157,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Münsterland Giro",
+   "start": "2027-10-03",
+   "eind": "2027-10-03",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47156,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Tre Valli Varesine",
+   "start": "2027-10-05",
+   "eind": "2027-10-05",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47158,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Gran Piemonte",
+   "start": "2027-10-07",
+   "eind": "2027-10-07",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47159,
+   "cq_tourid": null
+  },
+  {
    "naam": "Il Lombardia",
    "start": "2027-10-09",
    "eind": "2027-10-09",
@@ -462,6 +660,50 @@
    "is_grote_ronde": false,
    "soort": "eendags",
    "cq_raceid": 47141,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Paris - Tours",
+   "start": "2027-10-10",
+   "eind": "2027-10-10",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47160,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Giro del Veneto",
+   "start": "2027-10-13",
+   "eind": "2027-10-13",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47161,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Japan Cup",
+   "start": "2027-10-17",
+   "eind": "2027-10-17",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47162,
+   "cq_tourid": null
+  },
+  {
+   "naam": "Veneto Classic",
+   "start": "2027-10-17",
+   "eind": "2027-10-17",
+   "klasse": "PS",
+   "cq_categorie": "1.PS",
+   "is_grote_ronde": false,
+   "soort": "eendags",
+   "cq_raceid": 47163,
    "cq_tourid": null
   }
  ]
