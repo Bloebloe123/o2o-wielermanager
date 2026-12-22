@@ -1,6 +1,6 @@
 {
  "seizoen": 2027,
- "aantal": 64,
+ "aantal": 93,
  "koersen": [
   {
    "naam": "Tour Down Under",
@@ -344,6 +344,28 @@
    "cq_tourid": null
   },
   {
+   "naam": "Itzulia Basque Country",
+   "start": "2027-04-05",
+   "eind": "2027-04-10",
+   "klasse": "WT",
+   "cq_categorie": "2.WT2",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47183,
+   "cq_tourid": 4927
+  },
+  {
+   "naam": "Région Pays de la Loire Tour",
+   "start": "2027-04-06",
+   "eind": "2027-04-09",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47190,
+   "cq_tourid": 4937
+  },
+  {
    "naam": "Scheldeprijs",
    "start": "2027-04-07",
    "eind": "2027-04-07",
@@ -388,6 +410,17 @@
    "cq_tourid": null
   },
   {
+   "naam": "Tour of the Alps",
+   "start": "2027-04-19",
+   "eind": "2027-04-23",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47196,
+   "cq_tourid": 4938
+  },
+  {
    "naam": "Flèche Wallonne",
    "start": "2027-04-21",
    "eind": "2027-04-21",
@@ -408,6 +441,28 @@
    "soort": "eendags",
    "cq_raceid": 47133,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour of Turkey",
+   "start": "2027-04-25",
+   "eind": "2027-05-02",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47205,
+   "cq_tourid": 4939
+  },
+  {
+   "naam": "Tour de Romandie",
+   "start": "2027-04-27",
+   "eind": "2027-05-02",
+   "klasse": "WT",
+   "cq_categorie": "2.WT1",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47212,
+   "cq_tourid": 4928
   },
   {
    "naam": "Eschborn - Frankfurt",
@@ -432,6 +487,17 @@
    "cq_tourid": null
   },
   {
+   "naam": "Giro d'Italia",
+   "start": "2027-05-08",
+   "eind": "2027-05-30",
+   "klasse": "WT",
+   "cq_categorie": "GT2",
+   "is_grote_ronde": true,
+   "soort": "rittenkoers",
+   "cq_raceid": 47236,
+   "cq_tourid": 4929
+  },
+  {
    "naam": "Tro-Bro Léon",
    "start": "2027-05-09",
    "eind": "2027-05-09",
@@ -441,6 +507,17 @@
    "soort": "eendags",
    "cq_raceid": 47146,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour de Hongrie",
+   "start": "2027-05-12",
+   "eind": "2027-05-16",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47244,
+   "cq_tourid": 4940
   },
   {
    "naam": "Classique Dunkerque - Hauts de France",
@@ -454,6 +531,50 @@
    "cq_tourid": null
   },
   {
+   "naam": "4 Jours de Dunkerque",
+   "start": "2027-05-19",
+   "eind": "2027-05-23",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47250,
+   "cq_tourid": 4941
+  },
+  {
+   "naam": "Boucles de la Mayenne",
+   "start": "2027-05-27",
+   "eind": "2027-05-30",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47255,
+   "cq_tourid": 4942
+  },
+  {
+   "naam": "Tour of Norway",
+   "start": "2027-05-27",
+   "eind": "2027-05-30",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47260,
+   "cq_tourid": 4943
+  },
+  {
+   "naam": "Tour de Wallonie",
+   "start": "2027-05-31",
+   "eind": "2027-06-04",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47266,
+   "cq_tourid": 4944
+  },
+  {
    "naam": "Brussels Cycling Classic",
    "start": "2027-06-06",
    "eind": "2027-06-06",
@@ -463,6 +584,17 @@
    "soort": "eendags",
    "cq_raceid": 47148,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour Auvergne - Rhône-Alpes",
+   "start": "2027-06-06",
+   "eind": "2027-06-13",
+   "klasse": "WT",
+   "cq_categorie": "2.WT1",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47275,
+   "cq_tourid": 4930
   },
   {
    "naam": "Circuit Franco-Belge",
@@ -487,6 +619,72 @@
    "cq_tourid": null
   },
   {
+   "naam": "Belgium Tour",
+   "start": "2027-06-16",
+   "eind": "2027-06-20",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47283,
+   "cq_tourid": 4945
+  },
+  {
+   "naam": "Tour de Suisse",
+   "start": "2027-06-16",
+   "eind": "2027-06-20",
+   "klasse": "WT",
+   "cq_categorie": "2.WT1",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47289,
+   "cq_tourid": 4931
+  },
+  {
+   "naam": "Tour of Slovenia",
+   "start": "2027-06-17",
+   "eind": "2027-06-20",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47297,
+   "cq_tourid": 4946
+  },
+  {
+   "naam": "Tour de France",
+   "start": "2027-07-02",
+   "eind": "2027-07-25",
+   "klasse": "WT",
+   "cq_categorie": "GT1",
+   "is_grote_ronde": true,
+   "soort": "rittenkoers",
+   "cq_raceid": 47319,
+   "cq_tourid": 4932
+  },
+  {
+   "naam": "Tour of Magnificent Qinghai",
+   "start": "2027-07-10",
+   "eind": "2027-07-17",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47330,
+   "cq_tourid": 4947
+  },
+  {
+   "naam": "Danmark Rundt - Tour of Denmark",
+   "start": "2027-07-28",
+   "eind": "2027-08-01",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47336,
+   "cq_tourid": 4948
+  },
+  {
    "naam": "Clasica San Sebastian",
    "start": "2027-07-31",
    "eind": "2027-07-31",
@@ -496,6 +694,50 @@
    "soort": "eendags",
    "cq_raceid": 47136,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour de Pologne",
+   "start": "2027-08-02",
+   "eind": "2027-08-08",
+   "klasse": "WT",
+   "cq_categorie": "2.WT2",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47344,
+   "cq_tourid": 4933
+  },
+  {
+   "naam": "Vuelta a Burgos",
+   "start": "2027-08-03",
+   "eind": "2027-08-07",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47352,
+   "cq_tourid": 4949
+  },
+  {
+   "naam": "Arctic Race of Norway",
+   "start": "2027-08-12",
+   "eind": "2027-08-15",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47357,
+   "cq_tourid": 4950
+  },
+  {
+   "naam": "Czech Tour",
+   "start": "2027-08-12",
+   "eind": "2027-08-15",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47362,
+   "cq_tourid": 4951
   },
   {
    "naam": "ADAC Cyclassics - Hamburg",
@@ -509,6 +751,28 @@
    "cq_tourid": null
   },
   {
+   "naam": "Deutschland Tour",
+   "start": "2027-08-18",
+   "eind": "2027-08-22",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47368,
+   "cq_tourid": 4952
+  },
+  {
+   "naam": "Renewi Tour",
+   "start": "2027-08-18",
+   "eind": "2027-08-22",
+   "klasse": "WT",
+   "cq_categorie": "2.WT2",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47374,
+   "cq_tourid": 4934
+  },
+  {
    "naam": "Bretagne Classic - Ouest-France",
    "start": "2027-08-22",
    "eind": "2027-08-22",
@@ -518,6 +782,28 @@
    "soort": "eendags",
    "cq_raceid": 47138,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour of Britain",
+   "start": "2027-09-01",
+   "eind": "2027-09-05",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47381,
+   "cq_tourid": 4953
+  },
+  {
+   "naam": "Vuelta a España",
+   "start": "2027-09-04",
+   "eind": "2027-09-26",
+   "klasse": "WT",
+   "cq_categorie": "GT2",
+   "is_grote_ronde": true,
+   "soort": "rittenkoers",
+   "cq_raceid": 47403,
+   "cq_tourid": 4935
   },
   {
    "naam": "GP de Québec",
@@ -562,6 +848,17 @@
    "soort": "eendags",
    "cq_raceid": 47151,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour de Luxembourg",
+   "start": "2027-09-15",
+   "eind": "2027-09-19",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47411,
+   "cq_tourid": 4954
   },
   {
    "naam": "Flandrien 0.0 Classic",
@@ -630,6 +927,17 @@
    "cq_tourid": null
   },
   {
+   "naam": "Tour de Langkawi",
+   "start": "2027-10-03",
+   "eind": "2027-10-10",
+   "klasse": "PS",
+   "cq_categorie": "2.PS",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47420,
+   "cq_tourid": 4955
+  },
+  {
    "naam": "Tre Valli Varesine",
    "start": "2027-10-05",
    "eind": "2027-10-05",
@@ -672,6 +980,17 @@
    "soort": "eendags",
    "cq_raceid": 47160,
    "cq_tourid": null
+  },
+  {
+   "naam": "Tour of Guangxi",
+   "start": "2027-10-12",
+   "eind": "2027-10-17",
+   "klasse": "WT",
+   "cq_categorie": "2.WT2",
+   "is_grote_ronde": false,
+   "soort": "rittenkoers",
+   "cq_raceid": 47427,
+   "cq_tourid": 4936
   },
   {
    "naam": "Giro del Veneto",
