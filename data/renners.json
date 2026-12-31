@@ -1,9 +1,9 @@
 {
- "bijgewerkt": "2026-11-18T08:48:45+00:00",
+ "bijgewerkt": "2026-12-31T22:46:04+00:00",
  "seizoen": 2027,
  "ploegen_van_seizoen": 2026,
  "punten_van_seizoen": 2026,
- "punten_stand_op": "2026-10-18",
+ "punten_stand_op": "2026-12-31",
  "aantal": 956,
  "renners": [
   {
@@ -8137,6 +8137,21 @@
    }
   },
   {
+   "cq_riderid": 20784,
+   "naam": "KUDUS Merhawi Gebremedhin",
+   "land": "ERI",
+   "ploeg": "Burgos - Burpellet - BH",
+   "ploegcode": "BBH",
+   "ploegtype": "ProTeam",
+   "cq_punten_vorig_seizoen": 99,
+   "cq_punten_per_seizoen": {
+    "2026": 99,
+    "2025": 74,
+    "2024": 300,
+    "2023": 142
+   }
+  },
+  {
    "cq_riderid": 32720,
    "naam": "VADER Milan",
    "land": "NED",
@@ -8857,6 +8872,21 @@
    }
   },
   {
+   "cq_riderid": 34299,
+   "naam": "REGNANTI Matteo",
+   "land": "ITA",
+   "ploeg": "Solution Tech - Nippo - Rali",
+   "ploegcode": "TFT",
+   "ploegtype": "ProTeam",
+   "cq_punten_vorig_seizoen": 83,
+   "cq_punten_per_seizoen": {
+    "2026": 83,
+    "2025": 4,
+    "2024": 0,
+    "2023": 7
+   }
+  },
+  {
    "cq_riderid": 37012,
    "naam": "REMIJN Senna",
    "land": "NED",
@@ -9097,21 +9127,6 @@
    }
   },
   {
-   "cq_riderid": 20784,
-   "naam": "KUDUS Merhawi Gebremedhin",
-   "land": "ERI",
-   "ploeg": "Burgos - Burpellet - BH",
-   "ploegcode": "BBH",
-   "ploegtype": "ProTeam",
-   "cq_punten_vorig_seizoen": 77,
-   "cq_punten_per_seizoen": {
-    "2026": 77,
-    "2025": 74,
-    "2024": 300,
-    "2023": 142
-   }
-  },
-  {
    "cq_riderid": 27132,
    "naam": "LOPEZ PEREZ Juan Pedro",
    "land": "ESP",
@@ -9169,6 +9184,21 @@
     "2025": 211,
     "2024": 108,
     "2023": 619
+   }
+  },
+  {
+   "cq_riderid": 27291,
+   "naam": "MAYER Alexandre",
+   "land": "MRI",
+   "ploeg": "Burgos - Burpellet - BH",
+   "ploegcode": "BBH",
+   "ploegtype": "ProTeam",
+   "cq_punten_vorig_seizoen": 75,
+   "cq_punten_per_seizoen": {
+    "2026": 75,
+    "2025": 110,
+    "2024": 115,
+    "2023": 36
    }
   },
   {
@@ -9259,21 +9289,6 @@
     "2025": 157,
     "2024": 15,
     "2023": 11
-   }
-  },
-  {
-   "cq_riderid": 34299,
-   "naam": "REGNANTI Matteo",
-   "land": "ITA",
-   "ploeg": "Solution Tech - Nippo - Rali",
-   "ploegcode": "TFT",
-   "ploegtype": "ProTeam",
-   "cq_punten_vorig_seizoen": 73,
-   "cq_punten_per_seizoen": {
-    "2026": 73,
-    "2025": 4,
-    "2024": 0,
-    "2023": 7
    }
   },
   {
@@ -10414,21 +10429,6 @@
     "2025": 40,
     "2024": 96,
     "2023": 10
-   }
-  },
-  {
-   "cq_riderid": 27291,
-   "naam": "MAYER Alexandre",
-   "land": "MRI",
-   "ploeg": "Burgos - Burpellet - BH",
-   "ploegcode": "BBH",
-   "ploegtype": "ProTeam",
-   "cq_punten_vorig_seizoen": 52,
-   "cq_punten_per_seizoen": {
-    "2026": 52,
-    "2025": 110,
-    "2024": 115,
-    "2023": 36
    }
   },
   {
@@ -12787,6 +12787,21 @@
    }
   },
   {
+   "cq_riderid": 4021,
+   "naam": "ARASHIRO Yukiya",
+   "land": "JPN",
+   "ploeg": "Solution Tech - Nippo - Rali",
+   "ploegcode": "TFT",
+   "ploegtype": "ProTeam",
+   "cq_punten_vorig_seizoen": 10,
+   "cq_punten_per_seizoen": {
+    "2026": 10,
+    "2025": 139,
+    "2024": 48,
+    "2023": 56
+   }
+  },
+  {
    "cq_riderid": 35634,
    "naam": "CIPOLLINI Edoardo",
    "land": "ITA",
@@ -12874,6 +12889,21 @@
     "2025": 198,
     "2024": 241,
     "2023": 36
+   }
+  },
+  {
+   "cq_riderid": 35887,
+   "naam": "HO Yen Yi",
+   "land": "TPE",
+   "ploeg": "Equipo Kern Pharma",
+   "ploegcode": "EKP",
+   "ploegtype": "ProTeam",
+   "cq_punten_vorig_seizoen": 10,
+   "cq_punten_per_seizoen": {
+    "2026": 10,
+    "2025": 4,
+    "2024": 6,
+    "2023": 0
    }
   },
   {
@@ -13054,21 +13084,6 @@
     "2025": 5,
     "2024": 84,
     "2023": 72
-   }
-  },
-  {
-   "cq_riderid": 4021,
-   "naam": "ARASHIRO Yukiya",
-   "land": "JPN",
-   "ploeg": "Solution Tech - Nippo - Rali",
-   "ploegcode": "TFT",
-   "ploegtype": "ProTeam",
-   "cq_punten_vorig_seizoen": 6,
-   "cq_punten_per_seizoen": {
-    "2026": 6,
-    "2025": 139,
-    "2024": 48,
-    "2023": 56
    }
   },
   {
@@ -13879,21 +13894,6 @@
     "2025": 20,
     "2024": 50,
     "2023": 24
-   }
-  },
-  {
-   "cq_riderid": 35887,
-   "naam": "HO Yen Yi",
-   "land": "TPE",
-   "ploeg": "Equipo Kern Pharma",
-   "ploegcode": "EKP",
-   "ploegtype": "ProTeam",
-   "cq_punten_vorig_seizoen": 0,
-   "cq_punten_per_seizoen": {
-    "2026": 0,
-    "2025": 4,
-    "2024": 6,
-    "2023": 0
    }
   },
   {
